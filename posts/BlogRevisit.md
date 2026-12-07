@@ -54,7 +54,7 @@ gitHubApiClient.patch(url, Map.of("body", body));
 
 RestTemplate을 `new RestTemplate()`로 그냥 만들면 안쪽에서 HttpURLConnection을 쓰는데, 얘는 PATCH 메서드를 못 보낸다. 로컬에 가짜 서버 하나 띄워놓고 보내보니까 바로 이렇게 터졌다.
 
-```
+```text
 I/O error on PATCH request for "http://127.0.0.1:59307/repos/o/r/issues/15": Invalid HTTP method: PATCH
 ```
 
@@ -183,7 +183,7 @@ public class CacheConfig {
 
 로컬에서 찍어본 결과는 이랬다.
 
-```
+```text
 [원래 코드]
 비로그인 방문 키   : anonymousUser
 글 상세 category  : 없음
